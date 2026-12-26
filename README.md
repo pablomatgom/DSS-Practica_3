@@ -231,6 +231,7 @@ tres primeros documentos en la raíz y el resto en la carpeta `Pruebas`.
 - La distancia que muestra el mapa es **en línea recta**, no sigue las calles ni calcula el tiempo de
   viaje. Las indicaciones reales las da la aplicación de mapas del móvil con el botón Cómo llegar,
   y sin ninguna instalada se abre en el navegador.
-- La **imagen** de un producto es una URL que se escribe en Gestión, y no un archivo subido al servidor. Es
+- Las imágenes de ejemplo de los productos son fotos de **Wikimedia Commons**, con licencias libres, cuyos autores y
+  licencias figuran en el README de la Práctica 1. La **imagen** de un producto es una URL que se escribe en Gestión, y no un archivo subido al servidor. Es
   opcional, necesita conexión para descargarse y, si falta o falla, se ve un icono de reserva. Los productos no
   tienen descripción.
