@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">DSSShop</string>
+    <string name="map_hint">Elige un almacén o activa tu ubicación para ver la distancia</string>
+
+    <string name="catalog_title">Catálogo</string>
+    <string name="catalog_subtitle">Elige la cantidad y añade al carrito</string>
+    <string name="catalog_empty">No hay productos disponibles</string>
+    <string name="catalog_no_results">Ningún producto coincide con la búsqueda</string>
+    <string name="catalog_search_hint">Buscar producto</string>
+    <string name="cart_title">Carrito</string>
+    <string name="cart_empty">El carrito está vacío</string>
+    <string name="cart_empty_hint">Añade productos desde el catálogo</string>
+    <string name="action_add">Añadir</string>
+    <string name="action_remove">Quitar</string>
+    <string name="action_edit">Editar</string>
+    <string name="action_delete">Borrar</string>
+    <string name="action_checkout">Comprar</string>
+    <string name="action_add_product">Añadir producto</string>
+    <string name="action_directions">Cómo llegar</string>
+</resources>

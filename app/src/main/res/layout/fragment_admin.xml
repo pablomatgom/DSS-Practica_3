@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Contenedor de la pestaña Gestión: aquí se muestra fragment_login o fragment_manage
+     (LoginFragment o ManageFragment), según haya o no sesión iniciada. -->
+<androidx.fragment.app.FragmentContainerView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/adminContainer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" />

@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.DSSShop" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/shop_primary_dark</item>
+        <item name="colorOnPrimary">@color/shop_on_primary_dark</item>
+        <item name="colorPrimaryContainer">@color/shop_primary_container_dark</item>
+        <item name="colorOnPrimaryContainer">@color/shop_on_primary_container_dark</item>
+        <item name="colorSecondaryContainer">@color/shop_secondary_container_dark</item>
+        <item name="colorOnSecondaryContainer">@color/shop_on_secondary_container_dark</item>
+        <item name="colorSurface">@color/shop_surface_dark</item>
+        <item name="colorSurfaceVariant">@color/shop_surface_variant_dark</item>
+        <item name="colorError">@color/shop_error_dark</item>
+        <item name="android:colorBackground">@color/shop_surface_dark</item>
+        <item name="android:windowBackground">@color/shop_surface_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.DSSShop.Medium</item>
+    </style>
+</resources>

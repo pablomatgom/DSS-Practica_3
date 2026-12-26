@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta de la tienda (verde azulado) -->
+    <color name="shop_primary">#00695C</color>
+    <color name="shop_on_primary">#FFFFFFFF</color>
+    <color name="shop_primary_container">#B2DFDB</color>
+    <color name="shop_on_primary_container">#00201C</color>
+    <color name="shop_secondary_container">#D6E8E4</color>
+    <color name="shop_on_secondary_container">#0D1F1C</color>
+    <color name="shop_surface">#F6FAF9</color>
+    <color name="shop_surface_variant">#E3EDEB</color>
+    <color name="shop_error">#BA1A1A</color>
+
+    <color name="shop_primary_dark">#4DB6AC</color>
+    <color name="shop_on_primary_dark">#00201C</color>
+    <color name="shop_primary_container_dark">#004D43</color>
+    <color name="shop_on_primary_container_dark">#B2DFDB</color>
+    <color name="shop_secondary_container_dark">#2B3D39</color>
+    <color name="shop_on_secondary_container_dark">#D6E8E4</color>
+    <color name="shop_surface_dark">#101413</color>
+    <color name="shop_surface_variant_dark">#1F2928</color>
+    <color name="shop_error_dark">#FFB4AB</color>
+</resources>

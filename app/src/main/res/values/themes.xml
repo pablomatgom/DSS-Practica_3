@@ -1,0 +1,49 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.DSSShop" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/shop_primary</item>
+        <item name="colorOnPrimary">@color/shop_on_primary</item>
+        <item name="colorPrimaryContainer">@color/shop_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/shop_on_primary_container</item>
+        <item name="colorSecondaryContainer">@color/shop_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/shop_on_secondary_container</item>
+        <item name="colorSurface">@color/shop_surface</item>
+        <item name="colorSurfaceVariant">@color/shop_surface_variant</item>
+        <item name="colorError">@color/shop_error</item>
+        <item name="android:colorBackground">@color/shop_surface</item>
+        <item name="android:windowBackground">@color/shop_surface</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.DSSShop.Medium</item>
+    </style>
+
+    <style name="Theme.DSSShop" parent="Base.Theme.DSSShop" />
+
+    <style name="ShapeAppearance.DSSShop.Medium" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <!-- Tarjeta de lista (producto, línea de carrito, fila de gestión) -->
+    <style name="Widget.DSSShop.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">?attr/colorSurfaceVariant</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">0dp</item>
+    </style>
+
+    <!-- Botón cuadrado pequeño de cantidad (+ / −), 40 dp -->
+    <style name="Widget.DSSShop.QtyButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:layout_width">40dp</item>
+        <item name="android:layout_height">40dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:padding">0dp</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <!-- Acción destructiva secundaria (Borrar / Quitar) -->
+    <style name="Widget.DSSShop.DangerButton" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textColor">?attr/colorError</item>
+        <item name="iconTint">?attr/colorError</item>
+    </style>
+</resources>
