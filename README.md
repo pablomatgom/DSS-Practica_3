@@ -26,14 +26,21 @@ mensajes claros.
   incluye Android Studio sirve).
 - Emulador o móvil con **Android 8.0 (API 26)** o superior, con conexión a internet (el mapa
   descarga las teselas de OpenStreetMap).
-- El backend de la **Práctica 1** en marcha (JDK 17 y Maven Wrapper incluido).
+- El backend de la **Práctica 1**, en su versión ampliada **v2.0.1** o posterior, que añade la API REST, los almacenes y la
+  imagen del producto (JDK 17 y Maven Wrapper incluido). Está en
+  <https://github.com/pablomatgom/DSS-Practica_1/releases/tag/v2.0.1>. Las versiones anteriores, como la v1.0.0, no tienen
+  esos endpoints, y con ellas el mapa saldría sin almacenes.
 
 ## Instalación y ejecución
 
 ### 1. Arrancar el backend (Práctica 1)
 
+Hace falta la versión ampliada de la Práctica 1 (release v2.0.1 o posterior). Con
+`git clone https://github.com/pablomatgom/DSS-Practica_1` se obtiene la última, y su carpeta `data/` trae ya un catálogo de
+ejemplo de 19 productos con foto.
+
 ```bash
-cd Practica_1
+cd Practica_1                 # o DSS-Practica_1 si se clonó de GitHub
 ./mvnw spring-boot:run        # Windows: mvnw.cmd spring-boot:run
 ```
 
